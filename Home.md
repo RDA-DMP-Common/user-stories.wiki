@@ -6,6 +6,7 @@ The labelling scheme uses labels with colours. Labels with the same colour belon
 * repository operator
 * researcher
 * service provider (services other than the repository holding the data)
+Further stakeholders can be added when needed.
 
 ## Green Labels (phases in the 'life' of a DMP)
 [these are adapted from this UCF Research Lifecycle model](http://guides.ucf.edu/ScholarlyCommunication/ResearchLifecycle)
