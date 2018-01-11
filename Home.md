@@ -14,20 +14,19 @@ The labelling scheme uses labels with colours. Labels with the same colour belon
 * post-project phase
 
 ## Yellow Labels (the subject of the information being conveyed in the DMP)
-* access control
+* access control (related to privacy) 
 * data format
-* data volume
-* financial
+* data volume (size/quantity/number of files etc.)
+* financial (what budget and costings are allocated or projected)
 * licensing
-* metadata
-* methodologies
-* other policies
+* metadata (what metadata is associated with the data resource)
+* methodologies (for things like collection, preservation, reuse)
+* other policies (policies which are important or have been implemented in the DMP)
 * preservation policy
-* repository
-* reuse
+* repository (where the data resource will be kept)
+* reuse (statements about intended reuse)
 * security
-* storage
-* technical requirements
+* storage (technical and other requirements for storing the data)
 
 ## Red labels (to organise the processing of user-story - not used to classify the content)
 * question (this user-story will have a comment seeking some clarification)
