@@ -1,7 +1,7 @@
 ## Labels for classification of user stories
 The labelling scheme uses labels with colours. Labels with the same colour belong in a common 'vocabulary'.
 
-## Blue labels (Stakeholders)
+## Blue labels (stakeholders)
 * funder
 * repository operator
 * researcher
