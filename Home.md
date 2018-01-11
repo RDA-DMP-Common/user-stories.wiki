@@ -15,8 +15,8 @@ The labelling scheme uses labels with colours. Labels with the same colour belon
 
 ## Yellow Labels (the subject of the information being conveyed in the DMP)
 * access control (related to privacy) 
-* data format
-* data volume (size/quantity/number of files etc.)
+* format
+* volume (size/quantity/number of files etc.)
 * financial (what budget and costings are allocated or projected)
 * licensing
 * metadata (what metadata is associated with the data resource)
