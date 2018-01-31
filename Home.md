@@ -20,6 +20,7 @@ Further stakeholders can be added when needed.
 * format
 * volume (size/quantity/number of files etc.)
 * financial (what budget and costings are allocated or projected)
+* integration/automation (a user story which explicitly requires or directly implies automation or integration with some other system)
 * licensing
 * metadata (what metadata is associated with the data resource)
 * methodologies (for things like collection, preservation, reuse)
